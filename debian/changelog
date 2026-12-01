@@ -1,3 +1,15 @@
+deepin-font-manager (6.5.45) unstable; urgency=medium
+
+  * chore: Update version to 6.5.45
+  * [skip CI] Translate deepin-font-manager.ts in ru
+  * feat(log): convert logging calls, part 4/4
+  * feat(log): convert logging calls, part 3/4
+  * feat(log): convert logging calls, part 2/4
+  * feat(log): convert logging calls, part 1/4
+  * feat(log): add debug config core scaffolding
+
+ -- zhanghongyuan <zhanghongyuan@uniontech.com>  Tue, 01 Dec 2026 19:47:07 +0800
+
 deepin-font-manager (6.5.44) unstable; urgency=medium
 
   * docs(font-manager): add Portuguese help manual
