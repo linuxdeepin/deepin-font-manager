@@ -113,7 +113,7 @@
         <location filename="../deepin-font-manager/views/dfinstallerrordialog.cpp" line="466"/>
         <location filename="../deepin-font-manager/views/dfinstallerrordialog.cpp" line="493"/>
         <source>Same version installed</source>
-        <translation type="unfinished">Rovnaká verzia je nainštalovaná</translation>
+        <translation>Rovnaká verzia je už nainštalovaná</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfinstallerrordialog.cpp" line="131"/>
@@ -321,7 +321,7 @@
         <location filename="../deepin-font-manager/views/dfontinfoscrollarea.cpp" line="135"/>
         <location filename="../deepin-font-manager/views/dfontinfoscrollarea.cpp" line="203"/>
         <source>Unknown</source>
-        <translation type="unfinished">Neznáme</translation>
+        <translation>Neznáme</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontinfoscrollarea.cpp" line="85"/>
@@ -496,7 +496,7 @@
         <location filename="../deepin-font-manager/views/dfquickinstallwindow.cpp" line="229"/>
         <location filename="../deepin-font-manager/views/dfquickinstallwindow.cpp" line="253"/>
         <source>Unknown</source>
-        <translation type="unfinished">Neznáme</translation>
+        <translation>Neznáme</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfquickinstallwindow.cpp" line="133"/>
@@ -511,7 +511,7 @@
     <message>
         <location filename="../deepin-font-manager/views/dfquickinstallwindow.cpp" line="239"/>
         <source>Installed</source>
-        <translation type="unfinished">Nainštalované</translation>
+        <translation>Nainštalované</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfquickinstallwindow.cpp" line="244"/>

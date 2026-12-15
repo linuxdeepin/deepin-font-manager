@@ -45,7 +45,7 @@
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="144"/>
         <source>Cancel</source>
         <comment>button</comment>
-        <translation type="unfinished">Cancel</translation>
+        <translation>បោះបង់</translation>
     </message>
 </context>
 <context>
@@ -59,7 +59,7 @@
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="611"/>
         <source>Delete</source>
         <comment>button</comment>
-        <translation type="unfinished">Delete</translation>
+        <translation>លុប</translation>
     </message>
 </context>
 <context>
@@ -78,13 +78,13 @@
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="653"/>
         <source>Enable</source>
         <comment>button</comment>
-        <translation type="unfinished">Enable</translation>
+        <translation>បើកដំណើរការ</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="656"/>
         <source>Disable</source>
         <comment>button</comment>
-        <translation type="unfinished">Disable</translation>
+        <translation>បិទដំណើរការ</translation>
     </message>
 </context>
 <context>
@@ -97,7 +97,7 @@
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="536"/>
         <source>Cancel</source>
-        <translation type="unfinished">Cancel</translation>
+        <translation>បោះបង់</translation>
     </message>
 </context>
 <context>
@@ -210,7 +210,7 @@
     <message>
         <location filename="../libdeepin-font-manager/dfontwidget.cpp" line="128"/>
         <source>Broken file</source>
-        <translation type="unfinished">Broken file</translation>
+        <translation>ឯកសារខូច</translation>
     </message>
 </context>
 <context>
@@ -249,7 +249,7 @@
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="145"/>
         <source>Delete</source>
         <comment>button</comment>
-        <translation type="unfinished">Delete</translation>
+        <translation>លុប</translation>
     </message>
 </context>
 <context>
@@ -275,12 +275,12 @@
     <message>
         <location filename="../deepin-font-manager/views/dfinstallerrordialog.cpp" line="194"/>
         <source>Exit</source>
-        <translation type="unfinished">Exit</translation>
+        <translation>ចាកចេញ</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfinstallerrordialog.cpp" line="195"/>
         <source>Continue</source>
-        <translation type="unfinished">Continue</translation>
+        <translation>បន្ត</translation>
     </message>
 </context>
 <context>

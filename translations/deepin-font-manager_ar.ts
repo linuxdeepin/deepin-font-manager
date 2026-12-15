@@ -53,7 +53,7 @@
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="619"/>
         <source>%1 is a font family, if you proceed, all fonts in it will be deleted</source>
-        <translation>٪1 هو يعتبر عائلة خطوط ، في حالة المتابعة سيتم حذف جميع الخطوط الموجودة في هذه العائلة</translation>
+        <translation>%1 هو يعتبر عائلة خطوط، في حالة المتابعة سيتم حذف جميع الخطوط الموجودة في هذه العائلة</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="611"/>
@@ -67,12 +67,12 @@
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="636"/>
         <source>%1 is a font family, if you proceed, all fonts in it will be enabled</source>
-        <translation>٪1 هو يعتبر عائلة خطوط ، في حالة المتابعة سيتم تفعيل جميع الخطوط الموجودة في هذه العائلة</translation>
+        <translation>%1 هو يعتبر عائلة خطوط، في حالة المتابعة سيتم تفعيل جميع الخطوط الموجودة في هذه العائلة</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="638"/>
         <source>%1 is a font family, if you proceed, all fonts in it will be disabled</source>
-        <translation>٪1 هو يعتبر عائلة خطوط ، في حالة المتابعة سيتم تعطيل جميع الخطوط الموجودة في هذه العائلة</translation>
+        <translation>%1 هو يعتبر عائلة خطوط، في حالة المتابعة سيتم تعطيل جميع الخطوط الموجودة في هذه العائلة</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="653"/>
@@ -192,12 +192,12 @@
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="1779"/>
         <source>Failed to install %1 font. There is not enough disk space.</source>
-        <translation>فشل تثبيت الخط 1% ، لا توجد مساحة كافية على القرص.</translation>
+        <translation>فشل تثبيت الخط %1، لا توجد مساحة كافية على القرص.</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="1781"/>
         <source>Failed to install %1 fonts. There is not enough disk space.</source>
-        <translation>فشل تثبيت الخطوط 1% ، لا توجد مساحة كافية على القرص.</translation>
+        <translation>فشل تثبيت الخطوط %1، لا توجد مساحة كافية على القرص.</translation>
     </message>
     <message>
         <location filename="../libdeepin-font-manager/dcopyfilesmanager.h" line="12"/>
@@ -228,22 +228,22 @@
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="249"/>
         <source>The other %1 system fonts cannot be deleted</source>
-        <translation>لا يمكن الحذف نظراً لأن ٪1 تعتبر من خطوط النظام</translation>
+        <translation>لا يمكن الحذف نظراً لأن %1 تعتبر من خطوط النظام</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="253"/>
         <source>The font &quot;%1&quot; in use cannot be deleted</source>
-        <translation>لا يمكن الحذف الخط &quot;1%&quot; لأنه قيد الاستخدام</translation>
+        <translation>لا يمكن حذف الخط "%1" لأنه قيد الاستخدام</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="257"/>
         <source>The other %1 system fonts and the font &quot;%2&quot; in use cannot be deleted</source>
-        <translation>لا يمكن الحذف نظراً لأن  ٪1 تعتبر من خطوط النظام، بالإضافة إلى أن الخط &quot;٪2&quot; قيد الاستخدام حالياً</translation>
+        <translation>لا يمكن الحذف نظراً لأن %1 تعتبر من خطوط النظام، بالإضافة إلى أن الخط "%2" قيد الاستخدام حالياً</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="213"/>
         <source>Are you sure you want to delete %1 font(s)?</source>
-        <translation>هل أنت متأكد من أنك تريد حذف الخط (الخطوط) 1% ؟</translation>
+        <translation>هل أنت متأكد من أنك تريد حذف الخط (الخطوط) %1؟</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="145"/>
@@ -394,7 +394,7 @@
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="2257"/>
         <source>Failed to export %1 fonts. There is not enough disk space.</source>
-        <translation>فشل تصدير الخطوط 1% ، لا توجد مساحة كافية على القرص.</translation>
+        <translation>فشل تصدير الخطوط %1، لا توجد مساحة كافية على القرص.</translation>
     </message>
 </context>
 <context>
@@ -463,7 +463,7 @@
     <message>
         <location filename="../deepin-font-manager/interfaces/dfontpreviewlistview.cpp" line="2108"/>
         <source>%1 is in use, so you cannot disable it</source>
-        <translation>لا يمكن تعطيل 1% لأنه قيد الاستخدام</translation>
+        <translation>لا يمكن تعطيل %1 لأنه قيد الاستخدام</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/interfaces/dfontpreviewlistview.cpp" line="2110"/>

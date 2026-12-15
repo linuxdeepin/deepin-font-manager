@@ -197,7 +197,7 @@
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="1781"/>
         <source>Failed to install %1 fonts. There is not enough disk space.</source>
-        <translation>Не удалось установить шрифты % 1. Недостаточно места на диске.</translation>
+        <translation>Не удалось установить шрифты %1. Недостаточно места на диске.</translation>
     </message>
     <message>
         <location filename="../libdeepin-font-manager/dcopyfilesmanager.h" line="12"/>

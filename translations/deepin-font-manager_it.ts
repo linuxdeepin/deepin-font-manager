@@ -238,7 +238,7 @@
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="257"/>
         <source>The other %1 system fonts and the font &quot;%2&quot; in use cannot be deleted</source>
-        <translation>L&apos;altro font di sistema 51 ed il font in uso &quot;%2&quot; non possono essere eliminati</translation>
+        <translation>L'altro font di sistema %1 e il font in uso "%2" non possono essere eliminati</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="213"/>
@@ -347,13 +347,13 @@
         <location filename="../deepin-font-manager/views/dfontinfoscrollarea.cpp" line="131"/>
         <location filename="../deepin-font-manager/views/dfontinfoscrollarea.cpp" line="134"/>
         <source>Copyright</source>
-        <translation type="unfinished"></translation>
+        <translation>Diritti d'autore</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontinfoscrollarea.cpp" line="132"/>
         <location filename="../deepin-font-manager/views/dfontinfoscrollarea.cpp" line="135"/>
         <source>License Description</source>
-        <translation type="unfinished"></translation>
+        <translation>Descrizione della licenza</translation>
     </message>
 </context>
 <context>

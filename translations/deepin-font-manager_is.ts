@@ -6,37 +6,37 @@
     <message>
         <location filename="../deepin-font-manager/views/dsplitlistwidget.cpp" line="402"/>
         <source>All Fonts</source>
-        <translation type="unfinished"></translation>
+        <translation>Allar leturgerðir</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dsplitlistwidget.cpp" line="403"/>
         <source>System</source>
-        <translation type="unfinished"></translation>
+        <translation>Kerfi</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dsplitlistwidget.cpp" line="404"/>
         <source>User</source>
-        <translation type="unfinished"></translation>
+        <translation>Notandi</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dsplitlistwidget.cpp" line="405"/>
         <source>Favorites</source>
-        <translation type="unfinished"></translation>
+        <translation>Uppáhald</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dsplitlistwidget.cpp" line="406"/>
         <source>Active</source>
-        <translation type="unfinished"></translation>
+        <translation>Virk</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dsplitlistwidget.cpp" line="407"/>
         <source>Chinese</source>
-        <translation type="unfinished"></translation>
+        <translation>Kínverska</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dsplitlistwidget.cpp" line="408"/>
         <source>Monospaced</source>
-        <translation type="unfinished"></translation>
+        <translation>Jafnbreið</translation>
     </message>
 </context>
 <context>
@@ -45,7 +45,7 @@
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="144"/>
         <source>Cancel</source>
         <comment>button</comment>
-        <translation type="unfinished"></translation>
+        <translation>Hætta við</translation>
     </message>
 </context>
 <context>
@@ -53,13 +53,13 @@
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="619"/>
         <source>%1 is a font family, if you proceed, all fonts in it will be deleted</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 er leturfjölskylda; ef þú heldur áfram verða allir leturgerðir í henni eyddar</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="611"/>
         <source>Delete</source>
         <comment>button</comment>
-        <translation type="unfinished"></translation>
+        <translation>Eyða</translation>
     </message>
 </context>
 <context>
@@ -67,24 +67,24 @@
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="636"/>
         <source>%1 is a font family, if you proceed, all fonts in it will be enabled</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 er leturfjölskylda; ef þú heldur áfram verða allir leturgerðir í henni virkjaðar</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="638"/>
         <source>%1 is a font family, if you proceed, all fonts in it will be disabled</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 er leturfjölskylda; ef þú heldur áfram verða allir leturgerðir í henni gerðar óvirkar</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="653"/>
         <source>Enable</source>
         <comment>button</comment>
-        <translation type="unfinished"></translation>
+        <translation>Virkja</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="656"/>
         <source>Disable</source>
         <comment>button</comment>
-        <translation type="unfinished"></translation>
+        <translation>Óvirkja</translation>
     </message>
 </context>
 <context>
@@ -92,12 +92,12 @@
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="518"/>
         <source>Apply to all selected font families</source>
-        <translation type="unfinished"></translation>
+        <translation>Beita á allar valdar leturfjölskyldur</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="536"/>
         <source>Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>Hætta við</translation>
     </message>
 </context>
 <context>
@@ -106,20 +106,20 @@
         <location filename="../deepin-font-manager/views/dfinstallerrordialog.cpp" line="107"/>
         <location filename="../deepin-font-manager/views/dfinstallerrordialog.cpp" line="455"/>
         <source>Broken file</source>
-        <translation type="unfinished"></translation>
+        <translation>Skemmd skrá</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfinstallerrordialog.cpp" line="119"/>
         <location filename="../deepin-font-manager/views/dfinstallerrordialog.cpp" line="466"/>
         <location filename="../deepin-font-manager/views/dfinstallerrordialog.cpp" line="493"/>
         <source>Same version installed</source>
-        <translation type="unfinished"></translation>
+        <translation>Sama útgáfa er þegar uppsett</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfinstallerrordialog.cpp" line="131"/>
         <location filename="../deepin-font-manager/views/dfinstallerrordialog.cpp" line="477"/>
         <source>System Font</source>
-        <translation type="unfinished"></translation>
+        <translation>Kerfisleturgerð</translation>
     </message>
 </context>
 <context>
@@ -127,82 +127,82 @@
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="387"/>
         <source>Ctrl+Shift+/</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+Shift+/</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="401"/>
         <source>PgUp</source>
-        <translation type="unfinished"></translation>
+        <translation>PgUp</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="421"/>
         <source>PgDown</source>
-        <translation type="unfinished"></translation>
+        <translation>PgDown</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="442"/>
         <source>Ctrl+Alt+F</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+Alt+F</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="461"/>
         <source>Ctrl+F</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+F</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="544"/>
         <source>Ctrl+O</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+O</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="339"/>
         <source>Ctrl+=</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+=</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="356"/>
         <source>Ctrl+-</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+-</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="373"/>
         <source>Ctrl+0</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+0</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="1771"/>
         <source>%1 font installed</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 leturgerð uppsett</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="1773"/>
         <source>%1 fonts installed</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 leturgerðir uppsettar</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="496"/>
         <source>Alt+M</source>
-        <translation type="unfinished"></translation>
+        <translation>Alt+M</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="587"/>
         <source>CTRL+I</source>
-        <translation type="unfinished"></translation>
+        <translation>CTRL+I</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="1779"/>
         <source>Failed to install %1 font. There is not enough disk space.</source>
-        <translation type="unfinished"></translation>
+        <translation>Mistókst að setja upp %1 leturgerð. Ekki er nægt diskpláss.</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="1781"/>
         <source>Failed to install %1 fonts. There is not enough disk space.</source>
-        <translation type="unfinished"></translation>
+        <translation>Mistókst að setja upp %1 leturgerðir. Ekki er nægt diskpláss.</translation>
     </message>
     <message>
         <location filename="../libdeepin-font-manager/dcopyfilesmanager.h" line="12"/>
         <source>Fonts</source>
-        <translation type="unfinished"></translation>
+        <translation>Leturgerðir</translation>
     </message>
 </context>
 <context>
@@ -210,7 +210,7 @@
     <message>
         <location filename="../libdeepin-font-manager/dfontwidget.cpp" line="128"/>
         <source>Broken file</source>
-        <translation type="unfinished"></translation>
+        <translation>Skemmd skrá</translation>
     </message>
 </context>
 <context>
@@ -218,38 +218,38 @@
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="242"/>
         <source>This font will not be available to applications</source>
-        <translation type="unfinished"></translation>
+        <translation>Þessi leturgerð verður ekki aðgengileg forritum</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="245"/>
         <source>These fonts will not be available to applications</source>
-        <translation type="unfinished"></translation>
+        <translation>Þessar leturgerðir verða ekki aðgengilegar forritum</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="249"/>
         <source>The other %1 system fonts cannot be deleted</source>
-        <translation type="unfinished"></translation>
+        <translation>Hinar %1 kerfisleturgerðir er ekki hægt að eyða</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="253"/>
         <source>The font &quot;%1&quot; in use cannot be deleted</source>
-        <translation type="unfinished"></translation>
+        <translation>Leturgerðin „%1“ er í notkun og ekki hægt að eyða henni</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="257"/>
         <source>The other %1 system fonts and the font &quot;%2&quot; in use cannot be deleted</source>
-        <translation type="unfinished"></translation>
+        <translation>Hinar %1 kerfisleturgerðir og leturgerðin „%2“ í notkun er ekki hægt að eyða</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="213"/>
         <source>Are you sure you want to delete %1 font(s)?</source>
-        <translation type="unfinished"></translation>
+        <translation>Ertu viss um að þú viljir eyða %1 leturgerð(um)?</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="145"/>
         <source>Delete</source>
         <comment>button</comment>
-        <translation type="unfinished"></translation>
+        <translation>Eyða</translation>
     </message>
 </context>
 <context>
@@ -257,7 +257,7 @@
     <message>
         <location filename="../deepin-font-manager/views/dfontspinnerwidget.cpp" line="80"/>
         <source>Deleting fonts, please wait...</source>
-        <translation type="unfinished"></translation>
+        <translation>Verið er að eyða leturgerðum, vinsamlegast bíðið...</translation>
     </message>
 </context>
 <context>
@@ -265,22 +265,22 @@
     <message>
         <location filename="../deepin-font-manager/views/dfinstallerrordialog.cpp" line="159"/>
         <source>Font Verification</source>
-        <translation type="unfinished"></translation>
+        <translation>Leturgerðastadfesting</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfinstallerrordialog.cpp" line="267"/>
         <source>No fonts to be installed</source>
-        <translation type="unfinished"></translation>
+        <translation>Engar leturgerðir til uppsetningar</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfinstallerrordialog.cpp" line="194"/>
         <source>Exit</source>
-        <translation type="unfinished"></translation>
+        <translation>Hætta</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfinstallerrordialog.cpp" line="195"/>
         <source>Continue</source>
-        <translation type="unfinished"></translation>
+        <translation>Halda áfram</translation>
     </message>
 </context>
 <context>
@@ -288,7 +288,7 @@
     <message>
         <location filename="../libdeepin-font-manager/dfontpreviewitemdef.h" line="15"/>
         <source>Don&apos;t let your dreams be dreams</source>
-        <translation type="unfinished"></translation>
+        <translation>Ekki láta drauma þína vera drauma</translation>
     </message>
 </context>
 <context>
@@ -296,29 +296,29 @@
     <message>
         <location filename="../deepin-font-manager/views/dfontinfoscrollarea.cpp" line="139"/>
         <source>Basic info</source>
-        <translation type="unfinished"></translation>
+        <translation>Grunnupplýsingar</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontinfoscrollarea.cpp" line="63"/>
         <source>Style</source>
-        <translation type="unfinished"></translation>
+        <translation>Stíll</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontinfoscrollarea.cpp" line="65"/>
         <source>Type</source>
-        <translation type="unfinished"></translation>
+        <translation>Tegund</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontinfoscrollarea.cpp" line="70"/>
         <location filename="../deepin-font-manager/views/dfontinfoscrollarea.cpp" line="73"/>
         <source>Version</source>
-        <translation type="unfinished"></translation>
+        <translation>Útgáfa</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontinfoscrollarea.cpp" line="78"/>
         <location filename="../deepin-font-manager/views/dfontinfoscrollarea.cpp" line="82"/>
         <source>Description</source>
-        <translation type="unfinished"></translation>
+        <translation>Lýsing</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontinfoscrollarea.cpp" line="79"/>
@@ -326,34 +326,34 @@
         <location filename="../deepin-font-manager/views/dfontinfoscrollarea.cpp" line="135"/>
         <location filename="../deepin-font-manager/views/dfontinfoscrollarea.cpp" line="203"/>
         <source>Unknown</source>
-        <translation type="unfinished"></translation>
+        <translation>Óþekkt</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontinfoscrollarea.cpp" line="85"/>
         <source>Full name</source>
-        <translation type="unfinished"></translation>
+        <translation>Fullt nafn</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontinfoscrollarea.cpp" line="86"/>
         <source>Ps name</source>
-        <translation type="unfinished"></translation>
+        <translation>PS-nafn</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontinfoscrollarea.cpp" line="87"/>
         <source>Trademark</source>
-        <translation type="unfinished"></translation>
+        <translation>Vörumerki</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontinfoscrollarea.cpp" line="131"/>
         <location filename="../deepin-font-manager/views/dfontinfoscrollarea.cpp" line="134"/>
         <source>Copyright</source>
-        <translation type="unfinished"></translation>
+        <translation>Höfundarréttur</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontinfoscrollarea.cpp" line="132"/>
         <location filename="../deepin-font-manager/views/dfontinfoscrollarea.cpp" line="135"/>
         <source>License Description</source>
-        <translation type="unfinished"></translation>
+        <translation>Lýsing hugbúnaðarleyfis</translation>
     </message>
 </context>
 <context>
@@ -363,38 +363,38 @@
         <location filename="../deepin-font-manager/main.cpp" line="70"/>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="2470"/>
         <source>Font Manager</source>
-        <translation type="unfinished"></translation>
+        <translation>Leturgerðastjóri</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/main.cpp" line="69"/>
         <source>Font Manager helps users install and manage fonts.</source>
-        <translation type="unfinished"></translation>
+        <translation>Leturgerðastjóri hjálpar notendum að setja upp og stjórna leturgerðum.</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontspinnerwidget.cpp" line="39"/>
         <location filename="../deepin-font-manager/views/dfontspinnerwidget.cpp" line="77"/>
         <source>Loading fonts, please wait...</source>
-        <translation type="unfinished"></translation>
+        <translation>Hleð leturgerðum, vinsamlegast bíðið...</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="2246"/>
         <source>The font exported to your desktop</source>
-        <translation type="unfinished"></translation>
+        <translation>Leturgerðin var flutt út á skjáborðið þitt</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="2248"/>
         <source>%1 fonts exported to your desktop</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 leturgerðir fluttar út á skjáborðið þitt</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="2253"/>
         <source>Failed to export 1 font. There is not enough disk space.</source>
-        <translation type="unfinished"></translation>
+        <translation>Mistókst að flytja út 1 leturgerð. Ekki er nægt diskpláss.</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="2257"/>
         <source>Failed to export %1 fonts. There is not enough disk space.</source>
-        <translation type="unfinished"></translation>
+        <translation>Mistókst að flytja út %1 leturgerðir. Ekki er nægt diskpláss.</translation>
     </message>
 </context>
 <context>
@@ -403,49 +403,49 @@
         <location filename="../deepin-font-manager/interfaces/dfontmenumanager.cpp" line="64"/>
         <location filename="../deepin-font-manager/interfaces/dfontmenumanager.cpp" line="69"/>
         <source>Add font</source>
-        <translation type="unfinished"></translation>
+        <translation>Bæta við leturgerð</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/interfaces/dfontmenumanager.cpp" line="72"/>
         <location filename="../deepin-font-manager/interfaces/dfontmenumanager.cpp" line="302"/>
         <source>Enable</source>
-        <translation type="unfinished"></translation>
+        <translation>Virkja</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/interfaces/dfontmenumanager.cpp" line="298"/>
         <source>Disable</source>
-        <translation type="unfinished"></translation>
+        <translation>Óvirkja</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/interfaces/dfontmenumanager.cpp" line="74"/>
         <source>Delete</source>
-        <translation type="unfinished"></translation>
+        <translation>Eyða</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/interfaces/dfontmenumanager.cpp" line="78"/>
         <location filename="../deepin-font-manager/interfaces/dfontmenumanager.cpp" line="282"/>
         <source>Favorite</source>
-        <translation type="unfinished"></translation>
+        <translation>Uppáhald</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/interfaces/dfontmenumanager.cpp" line="279"/>
         <source>Unfavorite</source>
-        <translation type="unfinished"></translation>
+        <translation>Fjarlægja úr uppáhaldi</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/interfaces/dfontmenumanager.cpp" line="81"/>
         <source>Details</source>
-        <translation type="unfinished"></translation>
+        <translation>Upplýsingar</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/interfaces/dfontmenumanager.cpp" line="84"/>
         <source>Display in file manager</source>
-        <translation type="unfinished"></translation>
+        <translation>Sýna í skráastjóra</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/interfaces/dfontmenumanager.cpp" line="76"/>
         <source>Export</source>
-        <translation type="unfinished"></translation>
+        <translation>Flytja út</translation>
     </message>
 </context>
 <context>
@@ -453,27 +453,27 @@
     <message>
         <location filename="../deepin-font-manager/interfaces/dfontpreviewlistview.cpp" line="2117"/>
         <source>deactivated</source>
-        <translation type="unfinished"></translation>
+        <translation>óvirkjuð</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/interfaces/dfontpreviewlistview.cpp" line="2119"/>
         <source>The fonts have been deactivated</source>
-        <translation type="unfinished"></translation>
+        <translation>Leturgerðirnar hafa verið gerðar óvirkar</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/interfaces/dfontpreviewlistview.cpp" line="2108"/>
         <source>%1 is in use, so you cannot disable it</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 er í notkun, því er ekki hægt að gera hana óvirka</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/interfaces/dfontpreviewlistview.cpp" line="2110"/>
         <source>You cannot disable system fonts and the fonts in use</source>
-        <translation type="unfinished"></translation>
+        <translation>Þú getur ekki gert kerfisleturgerðir og leturgerðir í notkun óvirkar</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/interfaces/dfontpreviewlistview.cpp" line="2112"/>
         <source>You cannot disable system fonts</source>
-        <translation type="unfinished"></translation>
+        <translation>Þú getur ekki gert kerfisleturgerðir óvirkar</translation>
     </message>
 </context>
 <context>
@@ -481,12 +481,12 @@
     <message>
         <location filename="../deepin-font-manager/views/dfinstallnormalwindow.cpp" line="133"/>
         <source>Install Font</source>
-        <translation type="unfinished"></translation>
+        <translation>Setja upp leturgerð</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfinstallnormalwindow.cpp" line="146"/>
         <source>Verifying...</source>
-        <translation type="unfinished"></translation>
+        <translation>Staðfestir...</translation>
     </message>
 </context>
 <context>
@@ -496,27 +496,27 @@
         <location filename="../deepin-font-manager/views/dfquickinstallwindow.cpp" line="229"/>
         <location filename="../deepin-font-manager/views/dfquickinstallwindow.cpp" line="253"/>
         <source>Unknown</source>
-        <translation type="unfinished"></translation>
+        <translation>Óþekkt</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfquickinstallwindow.cpp" line="218"/>
         <source>Broken file</source>
-        <translation type="unfinished"></translation>
+        <translation>Skemmd skrá</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfquickinstallwindow.cpp" line="239"/>
         <source>Installed</source>
-        <translation type="unfinished"></translation>
+        <translation>Uppsett</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfquickinstallwindow.cpp" line="244"/>
         <source>Not Installed</source>
-        <translation type="unfinished"></translation>
+        <translation>Ekki uppsett</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfquickinstallwindow.cpp" line="133"/>
         <source>Install Font</source>
-        <translation type="unfinished"></translation>
+        <translation>Setja upp leturgerð</translation>
     </message>
 </context>
 <context>
@@ -524,17 +524,17 @@
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="686"/>
         <source>Search</source>
-        <translation type="unfinished"></translation>
+        <translation>Leita</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="880"/>
         <source>No search results</source>
-        <translation type="unfinished"></translation>
+        <translation>Engar leitarniðurstöður</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="902"/>
         <source>No fonts</source>
-        <translation type="unfinished"></translation>
+        <translation>Engar leturgerðir</translation>
     </message>
 </context>
 <context>
@@ -542,47 +542,47 @@
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="2452"/>
         <source>Help</source>
-        <translation type="unfinished"></translation>
+        <translation>Hjálp</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="2457"/>
         <source>Display shortcuts</source>
-        <translation type="unfinished"></translation>
+        <translation>Sýna flýtileiðir</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="2458"/>
         <source>Page up</source>
-        <translation type="unfinished"></translation>
+        <translation>Síða upp</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="2459"/>
         <source>Page down</source>
-        <translation type="unfinished"></translation>
+        <translation>Síða niður</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="2462"/>
         <source>Delete</source>
-        <translation type="unfinished"></translation>
+        <translation>Eyða</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="2463"/>
         <source>Add font</source>
-        <translation type="unfinished"></translation>
+        <translation>Bæta við leturgerð</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="2464"/>
         <source>Favorite</source>
-        <translation type="unfinished"></translation>
+        <translation>Uppáhald</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="2465"/>
         <source>Unfavorite</source>
-        <translation type="unfinished"></translation>
+        <translation>Fjarlægja úr uppáhaldi</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="2466"/>
         <source>Font info</source>
-        <translation type="unfinished"></translation>
+        <translation>Leturgerðaupplýsingar</translation>
     </message>
 </context>
 <context>
@@ -590,7 +590,7 @@
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="945"/>
         <source>Input preview text</source>
-        <translation type="unfinished"></translation>
+        <translation>Sláðu inn forskoðunartexta</translation>
     </message>
 </context>
 </TS>

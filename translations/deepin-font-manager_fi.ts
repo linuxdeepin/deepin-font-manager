@@ -394,7 +394,7 @@
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="2257"/>
         <source>Failed to export %1 fonts. There is not enough disk space.</source>
-        <translation>1% fontin vieminen epäonnistui. Levytila ei riitä.</translation>
+        <translation>%1 fontin vieminen epäonnistui. Levytila ei riitä.</translation>
     </message>
 </context>
 <context>

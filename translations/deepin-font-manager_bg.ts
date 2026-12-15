@@ -321,7 +321,7 @@
         <location filename="../deepin-font-manager/views/dfontinfoscrollarea.cpp" line="135"/>
         <location filename="../deepin-font-manager/views/dfontinfoscrollarea.cpp" line="203"/>
         <source>Unknown</source>
-        <translation type="unfinished">Непознат</translation>
+        <translation>Неизвестно</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontinfoscrollarea.cpp" line="85"/>
@@ -496,7 +496,7 @@
         <location filename="../deepin-font-manager/views/dfquickinstallwindow.cpp" line="229"/>
         <location filename="../deepin-font-manager/views/dfquickinstallwindow.cpp" line="253"/>
         <source>Unknown</source>
-        <translation type="unfinished">Непознат</translation>
+        <translation>Неизвестно</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfquickinstallwindow.cpp" line="133"/>
@@ -511,7 +511,7 @@
     <message>
         <location filename="../deepin-font-manager/views/dfquickinstallwindow.cpp" line="239"/>
         <source>Installed</source>
-        <translation type="unfinished">Инсталиран</translation>
+        <translation>Инсталиран</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfquickinstallwindow.cpp" line="244"/>
