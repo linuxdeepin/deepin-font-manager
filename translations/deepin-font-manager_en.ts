@@ -45,7 +45,7 @@
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="144"/>
         <source>Cancel</source>
         <comment>button</comment>
-        <translation type="unfinished">Cancel</translation>
+        <translation>Cancel</translation>
     </message>
 </context>
 <context>
@@ -53,13 +53,13 @@
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="619"/>
         <source>%1 is a font family, if you proceed, all fonts in it will be deleted</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 is a font family, if you proceed, all fonts in it will be deleted</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="611"/>
         <source>Delete</source>
         <comment>button</comment>
-        <translation type="unfinished">Delete</translation>
+        <translation>Delete</translation>
     </message>
 </context>
 <context>
@@ -67,24 +67,24 @@
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="636"/>
         <source>%1 is a font family, if you proceed, all fonts in it will be enabled</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 is a font family, if you proceed, all fonts in it will be enabled</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="638"/>
         <source>%1 is a font family, if you proceed, all fonts in it will be disabled</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 is a font family, if you proceed, all fonts in it will be disabled</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="653"/>
         <source>Enable</source>
         <comment>button</comment>
-        <translation type="unfinished">Enable</translation>
+        <translation>Enable</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="656"/>
         <source>Disable</source>
         <comment>button</comment>
-        <translation type="unfinished">Disable</translation>
+        <translation>Disable</translation>
     </message>
 </context>
 <context>
@@ -92,12 +92,12 @@
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="518"/>
         <source>Apply to all selected font families</source>
-        <translation type="unfinished"></translation>
+        <translation>Apply to all selected font families</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="536"/>
         <source>Cancel</source>
-        <translation type="unfinished">Cancel</translation>
+        <translation>Cancel</translation>
     </message>
 </context>
 <context>
@@ -182,27 +182,27 @@
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="496"/>
         <source>Alt+M</source>
-        <translation type="unfinished"></translation>
+        <translation>Alt+M</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="587"/>
         <source>CTRL+I</source>
-        <translation type="unfinished"></translation>
+        <translation>CTRL+I</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="1779"/>
         <source>Failed to install %1 font. There is not enough disk space.</source>
-        <translation type="unfinished"></translation>
+        <translation>Failed to install %1 font. There is not enough disk space.</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="1781"/>
         <source>Failed to install %1 fonts. There is not enough disk space.</source>
-        <translation type="unfinished"></translation>
+        <translation>Failed to install %1 fonts. There is not enough disk space.</translation>
     </message>
     <message>
         <location filename="../libdeepin-font-manager/dcopyfilesmanager.h" line="12"/>
         <source>Fonts</source>
-        <translation type="unfinished"></translation>
+        <translation>Fonts</translation>
     </message>
 </context>
 <context>
@@ -210,7 +210,7 @@
     <message>
         <location filename="../libdeepin-font-manager/dfontwidget.cpp" line="128"/>
         <source>Broken file</source>
-        <translation type="unfinished">Broken file</translation>
+        <translation>Broken file</translation>
     </message>
 </context>
 <context>
@@ -249,7 +249,7 @@
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="145"/>
         <source>Delete</source>
         <comment>button</comment>
-        <translation type="unfinished">Delete</translation>
+        <translation>Delete</translation>
     </message>
 </context>
 <context>
@@ -275,12 +275,12 @@
     <message>
         <location filename="../deepin-font-manager/views/dfinstallerrordialog.cpp" line="194"/>
         <source>Exit</source>
-        <translation type="unfinished">Exit</translation>
+        <translation>Exit</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfinstallerrordialog.cpp" line="195"/>
         <source>Continue</source>
-        <translation type="unfinished">Continue</translation>
+        <translation>Continue</translation>
     </message>
 </context>
 <context>
@@ -288,7 +288,7 @@
     <message>
         <location filename="../libdeepin-font-manager/dfontpreviewitemdef.h" line="15"/>
         <source>Don&apos;t let your dreams be dreams</source>
-        <translation type="unfinished"></translation>
+        <translation>Don't let your dreams be dreams</translation>
     </message>
 </context>
 <context>
@@ -347,13 +347,13 @@
         <location filename="../deepin-font-manager/views/dfontinfoscrollarea.cpp" line="131"/>
         <location filename="../deepin-font-manager/views/dfontinfoscrollarea.cpp" line="134"/>
         <source>Copyright</source>
-        <translation type="unfinished"></translation>
+        <translation>Copyright</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontinfoscrollarea.cpp" line="132"/>
         <location filename="../deepin-font-manager/views/dfontinfoscrollarea.cpp" line="135"/>
         <source>License Description</source>
-        <translation type="unfinished"></translation>
+        <translation>License Description</translation>
     </message>
 </context>
 <context>

@@ -228,7 +228,7 @@
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="249"/>
         <source>The other %1 system fonts cannot be deleted</source>
-        <translation>ລូຫ្គទុក្រដេ스크ូតទាំងអត្តីទៅក្រៅទុក្រដេ스크ូតមិនអាចលើងឹកបានទេ</translation>
+        <translation>ຟອນລະບົບອື່ນໆ %1 ບໍ່ສາມາດລຶບໄດ້</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="253"/>
@@ -238,7 +238,7 @@
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="257"/>
         <source>The other %1 system fonts and the font &quot;%2&quot; in use cannot be deleted</source>
-        <translation>រូបរាងទុក្រដេសktopទាំងអត្តីទៅក្រៅនិងទុក្រដេសktop &quot;%2&quot; ដែលកំពុងត្រូវបានប្រើប្រាសេនមិនអាចលើងឹកបានទេ</translation>
+        <translation>ຟອນລະບົບອື່ນໆ %1 ແລະຟອນ "%2" ທີ່ກຳລັງໃຊ້ງານຢູ່ ບໍ່ສາມາດລຶບໄດ້</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="213"/>
