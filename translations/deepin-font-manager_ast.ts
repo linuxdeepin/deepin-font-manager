@@ -1,4 +1,6 @@
-<?xml version="1.0" ?><!DOCTYPE TS><TS version="2.1" language="ast">
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE TS>
+<TS version="2.1" language="ast">
 <context>
     <name>Category</name>
     <message>
@@ -186,12 +188,12 @@
         <translation>Les otres %1 fonts del sistema nun puen ser elimináes</translation>
     </message>
     <message>
-        <source>The font "%1" in use cannot be deleted</source>
-        <translation>La fonte «%1» ta n'usu y nun pue desaniciase</translation>
+        <source>The font &quot;%1&quot; in use cannot be deleted</source>
+        <translation>La fonte «%1» ta n&apos;usu y nun pue desaniciase</translation>
     </message>
     <message>
-        <source>The other %1 system fonts and the font "%2" in use cannot be deleted</source>
-        <translation>Les otres %1 fonts del sistema y la fonte "%2" en usu nun puen ser elimináes</translation>
+        <source>The other %1 system fonts and the font &quot;%2&quot; in use cannot be deleted</source>
+        <translation>Les otres %1 fonts del sistema y la fonte &quot;%2&quot; en usu nun puen ser elimináes</translation>
     </message>
     <message>
         <source>Are you sure you want to delete %1 font(s)?</source>
@@ -232,7 +234,7 @@
 <context>
     <name>Font</name>
     <message>
-        <source>Don't let your dreams be dreams</source>
+        <source>Don&apos;t let your dreams be dreams</source>
         <translation>Fai que los suaños nun seyan sueños</translation>
     </message>
 </context>
@@ -365,11 +367,11 @@
     </message>
     <message>
         <source>%1 is in use, so you cannot disable it</source>
-        <translation>%1 ta n'usu polo que nun pues desactivar la fonte</translation>
+        <translation>%1 ta n&apos;usu polo que nun pues desactivar la fonte</translation>
     </message>
     <message>
         <source>You cannot disable system fonts and the fonts in use</source>
-        <translation>Nun pues desactivar les fontes del sistema y les que tán n'usu</translation>
+        <translation>Nun pues desactivar les fontes del sistema y les que tán n&apos;usu</translation>
     </message>
     <message>
         <source>You cannot disable system fonts</source>
@@ -403,7 +405,7 @@
     </message>
     <message>
         <source>Not Installed</source>
-        <translation>Nun s'instaló</translation>
+        <translation>Nun s&apos;instaló</translation>
     </message>
     <message>
         <source>Install Font</source>
