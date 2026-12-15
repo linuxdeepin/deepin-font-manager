@@ -265,7 +265,7 @@
     <message>
         <location filename="../deepin-font-manager/views/dfinstallerrordialog.cpp" line="159"/>
         <source>Font Verification</source>
-        <translation>Teckensnittsverifiering</translation>
+        <translation>Kontroll av teckensnitt</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfinstallerrordialog.cpp" line="267"/>
