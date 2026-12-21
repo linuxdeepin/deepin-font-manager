@@ -36,7 +36,7 @@
     <message>
         <location filename="../deepin-font-manager/views/dsplitlistwidget.cpp" line="408"/>
         <source>Monospaced</source>
-        <translation>Fast bredd</translation>
+        <translation>Monospace</translation>
     </message>
 </context>
 <context>
@@ -288,7 +288,7 @@
     <message>
         <location filename="../libdeepin-font-manager/dfontpreviewitemdef.h" line="15"/>
         <source>Don&apos;t let your dreams be dreams</source>
-        <translation>Låt inte dina drömmar bara vara drömmar</translation>
+        <translation>Låt inte dina drömmar stanna vid drömmar</translation>
     </message>
 </context>
 <context>
