@@ -35,7 +35,11 @@ PluginLogController::PluginLogController(QObject *parent)
 void PluginLogController::applyRules(const QString &rules)
 {
     // 只调整本插件声明分类的级别开关（fmLog 供编入插件的共享库代码使用）
+#if QT_VERSION_MAJOR > 5
     const QStringList items = rules.split(';', Qt::SkipEmptyParts);
+#else
+    const QStringList items = rules.split(';', QString::SkipEmptyParts);
+#endif
     applyCategory(const_cast<QLoggingCategory &>(fmLog()), items);
     applyCategory(const_cast<QLoggingCategory &>(fmPreviewLog()), items);
 }
