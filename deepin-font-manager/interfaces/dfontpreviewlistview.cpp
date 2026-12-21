@@ -2456,7 +2456,9 @@ void DFontPreviewListView::deleteCurFonts(QStringList &files, bool force)
     qCDebug(fmLog) << __FUNCTION__ << " before delete " << m_dataThread->getFontModelList().size() << m_fontPreviewProxyModel->rowCount();
 
     int deleteCount = files.count();
-    const QSet<QString> fileSet(files.begin(), files.end());
+    QSet<QString> fileSet;
+    for (const QString &file : files)
+        fileSet.insert(file);
 
     if (!force)
         updateSpinner(DFontSpinnerWidget::Delete, false);
