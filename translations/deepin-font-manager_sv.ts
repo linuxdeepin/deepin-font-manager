@@ -255,7 +255,7 @@
     <message>
         <location filename="../deepin-font-manager/views/dfontspinnerwidget.cpp" line="80"/>
         <source>Deleting fonts, please wait...</source>
-        <translation>Tar bort teckensnitt, vänta …</translation>
+        <translation>Tar bort teckensnitt. Vänta…</translation>
     </message>
 </context>
 <context>
@@ -334,7 +334,7 @@
     <message>
         <location filename="../deepin-font-manager/views/dfontinfoscrollarea.cpp" line="86"/>
         <source>Ps name</source>
-        <translation>PS-namn</translation>
+        <translation>PostScript-namn</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontinfoscrollarea.cpp" line="87"/>
@@ -372,7 +372,7 @@
         <location filename="../deepin-font-manager/views/dfontspinnerwidget.cpp" line="39"/>
         <location filename="../deepin-font-manager/views/dfontspinnerwidget.cpp" line="77"/>
         <source>Loading fonts, please wait...</source>
-        <translation>Läser in teckensnitt, vänta …</translation>
+        <translation>Läser in teckensnitt. Vänta…</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="2246"/>
