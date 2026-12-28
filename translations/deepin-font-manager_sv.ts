@@ -255,7 +255,7 @@
     <message>
         <location filename="../deepin-font-manager/views/dfontspinnerwidget.cpp" line="80"/>
         <source>Deleting fonts, please wait...</source>
-        <translation>Tar bort teckensnitt. Vänta…</translation>
+        <translation>Tar bort teckensnitt. Vänta …</translation>
     </message>
 </context>
 <context>
@@ -504,12 +504,12 @@
     <message>
         <location filename="../deepin-font-manager/views/dfquickinstallwindow.cpp" line="239"/>
         <source>Installed</source>
-        <translation>Installerat</translation>
+        <translation>Installerad</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfquickinstallwindow.cpp" line="244"/>
         <source>Not Installed</source>
-        <translation>Inte installerat</translation>
+        <translation>Inte installerad</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfquickinstallwindow.cpp" line="133"/>
