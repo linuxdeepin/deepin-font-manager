@@ -34,7 +34,7 @@
     <message>
         <location filename="../deepin-font-manager/views/dsplitlistwidget.cpp" line="408"/>
         <source>Monospaced</source>
-        <translation>Fast bredd</translation>
+        <translation>Fast teckenbredd</translation>
     </message>
 </context>
 <context>
