@@ -34,7 +34,7 @@
     <message>
         <location filename="../deepin-font-manager/views/dsplitlistwidget.cpp" line="408"/>
         <source>Monospaced</source>
-        <translation>Fast teckenbredd</translation>
+        <translation>Fast bredd</translation>
     </message>
 </context>
 <context>
@@ -231,12 +231,12 @@
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="253"/>
         <source>The font &quot;%1&quot; in use cannot be deleted</source>
-        <translation>Det använda teckensnittet ”%1” kan inte tas bort</translation>
+        <translation>Teckensnittet ”%1” används och kan inte tas bort</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="257"/>
         <source>The other %1 system fonts and the font &quot;%2&quot; in use cannot be deleted</source>
-        <translation>De övriga %1 systemteckensnitten och det använda teckensnittet ”%2” kan inte tas bort</translation>
+        <translation>De övriga %1 systemteckensnitten och teckensnittet ”%2”, som används, kan inte tas bort</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="213"/>
