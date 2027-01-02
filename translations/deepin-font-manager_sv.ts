@@ -34,7 +34,7 @@
     <message>
         <location filename="../deepin-font-manager/views/dsplitlistwidget.cpp" line="408"/>
         <source>Monospaced</source>
-        <translation>Fast bredd</translation>
+        <translation>Fast teckenbredd</translation>
     </message>
 </context>
 <context>
@@ -263,7 +263,7 @@
     <message>
         <location filename="../deepin-font-manager/views/dfinstallerrordialog.cpp" line="159"/>
         <source>Font Verification</source>
-        <translation>Kontroll av teckensnitt</translation>
+        <translation>Teckensnittskontroll</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfinstallerrordialog.cpp" line="267"/>
@@ -588,7 +588,7 @@
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="945"/>
         <source>Input preview text</source>
-        <translation>Ange förhandsvisningstext</translation>
+        <translation>Ange text för förhandsvisning</translation>
     </message>
 </context>
 </TS>
