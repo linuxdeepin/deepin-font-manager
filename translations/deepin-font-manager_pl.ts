@@ -1,6 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE TS>
-<TS version="2.1" language="pl">
+<?xml version="1.0" ?><!DOCTYPE TS><TS version="2.1" language="pl">
 <context>
     <name>Category</name>
     <message>
@@ -106,7 +104,7 @@
         <location filename="../deepin-font-manager/views/dfinstallerrordialog.cpp" line="107"/>
         <location filename="../deepin-font-manager/views/dfinstallerrordialog.cpp" line="455"/>
         <source>Broken file</source>
-        <translation>Plik uszkodzony</translation>
+        <translation>Uszkodzony plik</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfinstallerrordialog.cpp" line="119"/>
@@ -228,7 +226,7 @@
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="249"/>
         <source>The other %1 system fonts cannot be deleted</source>
-        <translation>Nie można usunąć innych czcionek systemowych %1</translation>
+        <translation>Nie można usunąć pozostałych czcionek systemowych %1</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="253"/>
@@ -275,7 +273,7 @@
     <message>
         <location filename="../deepin-font-manager/views/dfinstallerrordialog.cpp" line="194"/>
         <source>Exit</source>
-        <translation>Wyjście</translation>
+        <translation>Wyjdź</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfinstallerrordialog.cpp" line="195"/>
@@ -288,7 +286,7 @@
     <message>
         <location filename="../libdeepin-font-manager/dfontpreviewitemdef.h" line="15"/>
         <source>Don&apos;t let your dreams be dreams</source>
-        <translation>Nie pozwól, aby twoje sny były snami</translation>
+        <translation>Nie pozwól, aby Twoje marzenia pozostały tylko marzeniami</translation>
     </message>
 </context>
 <context>
@@ -468,7 +466,7 @@
     <message>
         <location filename="../deepin-font-manager/interfaces/dfontpreviewlistview.cpp" line="2110"/>
         <source>You cannot disable system fonts and the fonts in use</source>
-        <translation>Nie można wyłączyć czcionek systemowych, ani tych w użyciu</translation>
+        <translation>Nie można wyłączyć czcionek systemowych ani tych w użyciu</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/interfaces/dfontpreviewlistview.cpp" line="2112"/>
@@ -506,12 +504,12 @@
     <message>
         <location filename="../deepin-font-manager/views/dfquickinstallwindow.cpp" line="239"/>
         <source>Installed</source>
-        <translation>Zainstalowano</translation>
+        <translation>Zainstalowana</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfquickinstallwindow.cpp" line="244"/>
         <source>Not Installed</source>
-        <translation>Nie zainstalowany</translation>
+        <translation>Niezainstalowana</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfquickinstallwindow.cpp" line="133"/>

@@ -1,6 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE TS>
-<TS version="2.1" language="sv">
+<?xml version="1.0" ?><!DOCTYPE TS><TS version="2.1" language="sv">
 <context>
     <name>Category</name>
     <message>
@@ -36,7 +34,7 @@
     <message>
         <location filename="../deepin-font-manager/views/dsplitlistwidget.cpp" line="408"/>
         <source>Monospaced</source>
-        <translation>Monospace</translation>
+        <translation>Fast teckenbredd</translation>
     </message>
 </context>
 <context>
@@ -233,12 +231,12 @@
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="253"/>
         <source>The font &quot;%1&quot; in use cannot be deleted</source>
-        <translation>Det använda teckensnittet ”%1” kan inte tas bort</translation>
+        <translation>Teckensnittet ”%1” används och kan inte tas bort</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="257"/>
         <source>The other %1 system fonts and the font &quot;%2&quot; in use cannot be deleted</source>
-        <translation>De övriga %1 systemteckensnitten och det använda teckensnittet ”%2” kan inte tas bort</translation>
+        <translation>De övriga %1 systemteckensnitten och teckensnittet ”%2”, som används, kan inte tas bort</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfdeletedialog.cpp" line="213"/>
@@ -257,7 +255,7 @@
     <message>
         <location filename="../deepin-font-manager/views/dfontspinnerwidget.cpp" line="80"/>
         <source>Deleting fonts, please wait...</source>
-        <translation>Tar bort teckensnitt, vänta …</translation>
+        <translation>Tar bort teckensnitt. Vänta …</translation>
     </message>
 </context>
 <context>
@@ -265,7 +263,7 @@
     <message>
         <location filename="../deepin-font-manager/views/dfinstallerrordialog.cpp" line="159"/>
         <source>Font Verification</source>
-        <translation>Kontroll av teckensnitt</translation>
+        <translation>Teckensnittskontroll</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfinstallerrordialog.cpp" line="267"/>
@@ -336,7 +334,7 @@
     <message>
         <location filename="../deepin-font-manager/views/dfontinfoscrollarea.cpp" line="86"/>
         <source>Ps name</source>
-        <translation>PS-namn</translation>
+        <translation>PostScript-namn</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontinfoscrollarea.cpp" line="87"/>
@@ -374,7 +372,7 @@
         <location filename="../deepin-font-manager/views/dfontspinnerwidget.cpp" line="39"/>
         <location filename="../deepin-font-manager/views/dfontspinnerwidget.cpp" line="77"/>
         <source>Loading fonts, please wait...</source>
-        <translation>Läser in teckensnitt, vänta …</translation>
+        <translation>Läser in teckensnitt. Vänta…</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="2246"/>
@@ -506,12 +504,12 @@
     <message>
         <location filename="../deepin-font-manager/views/dfquickinstallwindow.cpp" line="239"/>
         <source>Installed</source>
-        <translation>Installerat</translation>
+        <translation>Installerad</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfquickinstallwindow.cpp" line="244"/>
         <source>Not Installed</source>
-        <translation>Inte installerat</translation>
+        <translation>Inte installerad</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfquickinstallwindow.cpp" line="133"/>
@@ -547,7 +545,7 @@
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="2457"/>
         <source>Display shortcuts</source>
-        <translation>Visa kortkommandon</translation>
+        <translation>Visa snabbtangenter</translation>
     </message>
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="2458"/>
@@ -590,7 +588,7 @@
     <message>
         <location filename="../deepin-font-manager/views/dfontmgrmainwindow.cpp" line="945"/>
         <source>Input preview text</source>
-        <translation>Ange förhandsvisningstext</translation>
+        <translation>Ange text för förhandsvisning</translation>
     </message>
 </context>
 </TS>
